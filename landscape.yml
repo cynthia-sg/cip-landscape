@@ -55,6 +55,11 @@ landscape:
             crunchbase: https://www.crunchbase.com/organization/cybertrust
             twitter: https://twitter.com/Cybertrust_JP
           - item:
+            name: Freexian
+            homepage_url: https://freexian.com/
+            logo: freexian.svg
+            description: Freexian provides a range of services focused on Free Software, particularly specializing in Debian GNU/Linux, including consulting, custom development, support, and training.
+          - item:
             name: Hitachi, Ltd.
             homepage_url: https://hitachi.com/
             logo: hitachi_ltd.svg
@@ -83,4 +88,9 @@ landscape:
               linkedin_url: https://www.linkedin.com/company/moxa
       - subcategory:
         name: Associate
-        items: []
+        items:
+          - item:
+            name: Ritsumeikan University
+            homepage_url: https://ritsumei.ac.jp/
+            logo: ritsumeikan_university.svg
+            description: '立命館大学: Private university in Japan offering diverse academic programs and hosting the International Joint Digital Archiving Center for Japanese Art & Culture.'
