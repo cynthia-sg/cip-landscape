@@ -32,6 +32,15 @@ landscape:
             twitter: https://twitter.com/ToshibaAmerica
             extra:
               linkedin_url: https://www.linkedin.com/company/toshiba-corporation
+          - item:
+            name: Xylem, Inc.
+            homepage_url: https://xyleminc.com/
+            logo: xylem_inc.svg
+            description: Xylem, founded in 2011, is a world leader in water technology; offering equipment and services for water and wastewater applications. Xylem products include analytical instruments, controllers, pumps and accessories, and water and wastewater solutions. They have many well-known brands including FloJet, Godwin, and Tideland. Xylem products can be found in more than 150 countries.
+            crunchbase: https://www.crunchbase.com/organization/xylem-inc
+            twitter: https://twitter.com/Xylem
+            extra:
+              linkedin_url: https://www.linkedin.com/company/itt-water-&-wastewater
       - subcategory:
         name: Gold
         items:
@@ -54,6 +63,11 @@ landscape:
             description: formerly  Miracle Linux Corporation
             crunchbase: https://www.crunchbase.com/organization/cybertrust
             twitter: https://twitter.com/Cybertrust_JP
+          - item:
+            name: Freexian
+            homepage_url: https://freexian.com/
+            logo: freexian.svg
+            description: Founded in 2005 and led by long-standing Debian developers, Freexian is a trusted partner for businesses that rely on Debian for their infrastructure and products. Freexian’s flagship offerings include Debian LTS and ELTS, which extend security support up to ten years; PHP LTS across Debian and Ubuntu releases; and Debusine, a SaaS platform that streamlines Debian continuous integration, from source building to software delivery. Notable achievements include developing Kali Linux for OffSec and operating debusine.debian.net, a Debusine instance that supports the Debian community. Deeply committed to the long-term sustainability of Debian, Freexian actively invests in upstream development, funds community projects, and supports Debian contributors.
           - item:
             name: Hitachi, Ltd.
             homepage_url: https://hitachi.com/
@@ -83,4 +97,9 @@ landscape:
               linkedin_url: https://www.linkedin.com/company/moxa
       - subcategory:
         name: Associate
-        items: []
+        items:
+          - item:
+            name: Ritsumeikan University
+            homepage_url: https://en.ritsumei.ac.jp/
+            logo: ritsumeikan_university.svg
+            description: Founded in 1900 in Kyoto, Ritsumeikan University is one of Japan’s leading comprehensive private universities, with campuses in Kyoto, Osaka, and Shiga. The university promotes excellence in education and research, cultivates talent capable of thriving on the global stage, and is committed to creating new knowledge and technologies to address societal challenges.
